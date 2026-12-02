@@ -30,7 +30,7 @@ outputs:
         - ${{ compiler('cxx') }}
         - ${{ stdlib("c") }}
         - cmake
-        - pkg-config
+        - pkgconfig
         - ${{ "jemalloc" if linux }}
         - ${{ "make" if not win }}
         - if: build_platform != target_platform
